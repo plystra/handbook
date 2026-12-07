@@ -4,7 +4,7 @@
 
 A sponsored project is an independently owned project that receives support from Plystra. Its owner keeps full ownership and control of it, and Plystra takes no part in its decisions unless both sides agree otherwise.
 
-Sponsorship is given at the steward's discretion. Plystra decides whom to sponsor, what to give, and for how long. The support may be money, services, resources, or anything else the steward chooses. There is no application, admission list, or standard review, and no project is entitled to sponsorship.
+Sponsorship is given at the steward's discretion. Plystra decides whom to sponsor, what to give, and for how long. The support may be money, services, resources, or anything else the steward chooses. There is no application, admission list, or Craft review, and no project is entitled to sponsorship.
 
 ## 2. Sponsorship is not endorsement
 
@@ -14,7 +14,7 @@ For the same reason, sponsorship does not by itself let the project use the Plys
 
 ## 3. Stating the sponsorship
 
-A sponsored project may state the sponsorship publicly only with Plystra's separate written consent. The consent names where the statement may appear, and Plystra may withdraw it at any time. The statement is:
+A sponsored project may state the sponsorship publicly only with Plystra's separate written consent. The consent names where the statement may appear, covers text wording only, and grants no right to use the Plystra wordmark, lockup, or other Plystra brand visual assets (see [Brand Use](../brand-use.md)); Plystra may withdraw it at any time. The statement is:
 
 > Sponsored by Plystra.
 

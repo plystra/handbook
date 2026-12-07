@@ -4,7 +4,7 @@
 
 A Plystra project is a project owned and stewarded by Plystra LLC. Plystra is responsible for it in full.
 
-A Plystra project may be named after Plystra, such as "Plystra Auth", or carry a name of its own. A distinct name, domain, technical stack, business model, or maturity level does not change what the project is or what it owes. A project with a name of its own may keep the Plystra name off its own brand surfaces where its identity calls for it; its records and its relationship statement still say that it is a Plystra project.
+A Plystra project may be named after Plystra, such as "Plystra Auth", or carry a name of its own. A distinct name, domain, technical stack, business model, or maturity level does not change what the project is or what it owes. A project with a name of its own may establish a complete, independent brand identity—including its own name, logo, mark, and visual system—and may keep the Plystra name and wordmark off its own brand surfaces where its identity calls for it. Brand independence does not change ownership; its records and formal relationship statements still identify it as a Plystra project.
 
 ## 2. Admission
 
@@ -31,4 +31,4 @@ A Plystra project can say:
 
 ## 5. Retirement
 
-Retiring a Plystra project is acceptable. Abandoning one silently is not. A retired project follows the [retirement requirements](https://github.com/plystra/craft/blob/main/principles/10-release-and-maintenance.md#9-retirement) in Craft.
+Retiring a Plystra project is acceptable. Abandoning one silently is not. A retired project should follow the [retirement guidance](https://github.com/plystra/craft/blob/main/principles/10-release-and-maintenance.md#9-retirement) in Craft.

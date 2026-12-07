@@ -35,7 +35,7 @@ Exchanging ideas is not a partnership. Plystra talks with many creators about th
 A product becomes a partner project when both of these are true:
 
 1. the author has shared the product's source repository with Plystra, as described in [Source sharing](#source-sharing); and
-2. Plystra's steward has consented in writing, after reviewing the product against the Plystra standard, and both sides have signed the partnership agreement.
+2. Plystra's steward has consented in writing, after both sides agree which Craft provisions apply and Plystra's steward reviews the product against those provisions, and both sides sign the partnership agreement.
 
 ## Two forms of partnership
 
@@ -55,19 +55,19 @@ A partnership forms in stages. Everything before the written consent is getting 
 
 1. **Exchange.** Plystra and the author talk at length about the product, how the author works, and what each side expects. Plystra partners with people before it partners with products; a strong product from someone Plystra does not trust does not proceed. Exchange alone never makes a partnership.
 2. **Trial collaboration.** Plystra and the author take on one concrete question about the product together, such as a decision, a design, or a release, for two to four weeks. The trial shows how each side works, makes decisions, uses tools, handles feedback, keeps commitments, and resolves disagreement. It shows the author as much about Plystra as it shows Plystra about the author. A short trial agreement is signed before the trial begins; see [The trial agreement](#the-trial-agreement).
-3. **Source sharing and standard review.** The author shares the product's source repository and declares its third-party dependencies, and Plystra's steward reviews the product against the Plystra standard. If it does not meet the standard, Plystra deletes its copy of the source, the product is not a partner project, and the public never learns of the review.
-4. **Written consent and agreement.** If the product meets the standard, Plystra's steward consents in writing, and both sides sign a partnership agreement that names its form, records the terms in this document and the Craft provisions the product must meet, and grants the author the right to state Plystra's participation. The partnership begins on that day.
-5. **Working together and continuing review.** Plystra and the author keep shaping the product together, in whatever form suits it. The standard applies to every release, and Plystra may review the product at any time.
+3. **Source sharing and Craft review.** Before review begins, both sides identify the Craft provisions proposed to apply to the product. The author shares the product's source repository and declares its third-party dependencies, and Plystra's steward reviews the product against those agreed provisions. If it does not meet them, Plystra deletes its copy of the source, the product is not a partner project, and the public never learns of the review.
+4. **Written consent and agreement.** If the product meets those provisions, Plystra's steward consents in writing, and both sides sign a partnership agreement that names its form, records the terms in this document and the agreed Craft provisions the product must meet, and grants the author the right to state Plystra's participation. The partnership begins on that day, whether or not Plystra's participation is stated publicly.
+5. **Working together and continuing review.** Plystra and the author keep shaping the product together, in whatever form suits it. The Craft provisions named in the partnership agreement apply to every release, and Plystra may review the product against them at any time; Plystra does not unilaterally expand those obligations beyond the agreement.
 
 ## The trial agreement
 
-The trial and the standard review happen before the partnership agreement, so they are covered by their own short agreement, signed before any work or source is exchanged. It settles three things.
+The trial and the Craft review happen before the partnership agreement, so they are covered by their own short agreement, signed before any work or source is exchanged. It settles three things.
 
 First, contributions. Everything Plystra contributes during the trial belongs to the author, on the same terms as in [Ownership](#ownership). Plystra's existing materials used in the trial remain Plystra's, and the author receives a perpetual license to use them in the product.
 
 Second, confidentiality. Each side keeps the other's source, unreleased plans, and non-public information confidential, and uses it only to evaluate the partnership. The limits of this obligation are the same as in [What Plystra promises](#what-plystra-promises).
 
-Third, what happens if no partnership follows. Either side may end the trial at any time, for any reason, without owing anything. If the trial or the standard review ends without a partnership agreement, the author keeps everything produced in the trial, Plystra deletes its copy of the author's source, and neither side mentions the trial publicly unless both agree. The trial creates no obligation to sign a partnership agreement and gives Plystra no right of first negotiation.
+Third, what happens if no partnership follows. Either side may end the trial at any time, for any reason, without owing anything. If the trial or the Craft review ends without a partnership agreement, the author keeps everything produced in the trial, Plystra deletes its copy of the author's source, and neither side mentions the trial publicly unless both agree. The trial creates no obligation to sign a partnership agreement and gives Plystra no right of first negotiation.
 
 ## Ownership
 
@@ -75,11 +75,11 @@ The author owns the product. The copyright in the product's code, design, and co
 
 Plystra's contributions belong to the author. Plystra assigns to the author all transferable rights in the code, designs, writing, and other material it contributes to the product during the partnership, keeps no claim to them, and asks for nothing in return, whether the partnership lasts or not. Ideas, suggestions, and criticism are not property that can be assigned; Plystra claims no right in any idea it offers, and the author is free to use them all.
 
-Two things are not contributions to the product and are excluded from that assignment. First, materials Plystra created outside the partnership and brings into it, such as Plystra's own libraries, tools, and components, remain Plystra's; the author receives a perpetual license to use them in the product, which continues after the partnership ends. Second, the Plystra name, wordmark, and visual identity remain Plystra's and may be used only as described in [Stating Plystra's participation](#stating-plystras-participation).
+Two things are not contributions to the product and are excluded from that assignment. First, materials Plystra created outside the partnership and brings into it, such as Plystra's own libraries, tools, and components, remain Plystra's; the author receives a perpetual license to use them in the product, which continues after the partnership ends. Second, the Plystra name, wordmark, lockup, and visual identity remain Plystra's; a partnership grants no right to use Plystra's wordmark, lockup, or other brand visual assets, and permits only the agreed text wording described in [Stating Plystra's participation](#stating-plystras-participation) under [Brand Use](../brand-use.md).
 
 ## Source sharing
 
-The author shares with Plystra the source repository of what the author provides: the product itself and its official website. Sharing begins with the standard review and continues for the whole partnership. Plystra may read, review, and change all of it.
+The author shares with Plystra the source repository of what the author provides: the product itself and its official website. Sharing begins with the Craft review and continues for the whole partnership. Plystra may read, review, and change all of it.
 
 Third-party services, tools, libraries, and scripts that the author does not provide are not shared, but each one must be declared in writing: what it is, who provides it, what it does in the product, and what data it receives. The author keeps this declaration current and updates it before any release that adds, removes, or changes a third-party dependency.
 
@@ -120,7 +120,7 @@ Plystra makes these commitments to every author, and the agreement records them:
 - **Confidentiality.** Plystra keeps the author's unreleased source, trade secrets, unreleased plans, and other non-public information confidential, and uses them only for the partnership. Information that is public, that Plystra already knew, or that Plystra develops independently is not confidential.
 - **Independent work stays free.** Confidentiality does not stop Plystra from independently developing products in any field, including ones similar to the author's, so long as it does not use the author's confidential information. During the partnership, Plystra tells the author before it begins work on a product that would compete directly with the partner product.
 - **Prompt, transparent payment.** In a product and sales partnership, Plystra LLC sends the author a statement every month and pays within 30 days after the month ends. Any amount held back is shown on the statement with the reason.
-- **Credit.** Wherever Plystra's participation is stated, the author is named, and the product's own name comes first.
+- **Credit.** Wherever Plystra's participation is stated, the product's own name comes first and the creator is credited under the personal, team, or organization name they approve, as described in [Stating Plystra's participation](#stating-plystras-participation).
 - **Its own mistakes.** In a product and sales partnership, Plystra LLC bears the consequences of its own errors in running the sales account, such as incorrect charges, payout errors, and misconfigured listings, and indemnifies the author for them.
 - **A clean end.** When the partnership ends, Plystra stops using the author's source, except where the agreement gives it a limited right to run the product to serve existing customers during a sales transition, keeps an archived copy only where the law or an open claim requires it, and deletes it when that need ends.
 
@@ -141,19 +141,23 @@ In the same form, Plystra LLC may deduct refunds and chargebacks from amounts ow
 
 ## Stating Plystra's participation
 
-When Plystra consents in writing and the partnership agreement is signed, the author receives the right to state publicly that Plystra participates in the product. Before that, the product carries no Plystra name, mark, or reference anywhere. The right is revocable: Plystra may withdraw it at any time, as described in [Withdrawing consent](#withdrawing-consent).
+When Plystra consents in writing and the partnership agreement is signed, the author receives the right to state publicly that Plystra participates in the product. Before that, the product carries no Plystra name, mark, or reference anywhere. The right is revocable: Plystra may withdraw it at any time, as described in [Withdrawing consent](#withdrawing-consent). It covers agreed text wording only and grants no permission to use the Plystra wordmark, lockup, or other Plystra brand visual assets (see [Brand Use](../brand-use.md)).
 
 In a product partnership, stating Plystra's participation is the author's choice. In a product and sales partnership, it is required: the product's official website, its repository, and its store listings each state clearly that Plystra participates in the product, for as long as Plystra sells it.
 
-The statement is a current endorsement, as defined in [Current endorsement and historical attribution](#current-endorsement-and-historical-attribution). The wording is agreed in writing for each product and need not follow a fixed form. For example:
+The statement is a current endorsement, as defined in [Current endorsement and historical attribution](#current-endorsement-and-historical-attribution). The wording is agreed in writing for each product and may fit the context in which it appears. A standalone statement of the relationship must put the product first and identify the creator using the personal, team, or organization name the creator approves, for example:
 
-> Made by [Author] with Plystra.
+> [Product], made by [Creator] with Plystra.
+
+> [Product] is a partnership between [Creator] and Plystra.
+
+When both the product's name and the creator's identity are already clearly shown in the same display context, a short form may be used without repeating them, for example:
+
+> Made with Plystra.
 
 > Made in partnership with Plystra.
 
-> [Product] is a partnership between [Author] and Plystra.
-
-Whatever the wording, it must make Plystra's participation plain to a reader, and it must not describe the product as a Plystra project. Receipts name the seller under the sales structure in use.
+Whatever the wording, it must make Plystra's participation plain to a reader, must not describe the product as a Plystra project, and must not lead anyone to believe that Plystra owns or originally created the product. Receipts name the seller under the sales structure in use.
 
 ## Decisions
 
@@ -169,7 +173,7 @@ Either side may end a partnership. How it ends depends on why.
 
 Two kinds of statement are treated differently when a partnership ends.
 
-A **current endorsement** is any statement that Plystra participates in the product now, or any use of the Plystra name, wordmark, or visual identity on a current surface: the product, its official website, its repository's README and description, its store listings, and its current marketing. Current endorsement exists only while Plystra permits it.
+A **current endorsement** is any statement that Plystra participates in the product now, or any current reference to Plystra on a current surface: the product, its official website, its repository's README and description, its store listings, and its current marketing. Current endorsement exists only while Plystra permits it.
 
 A **historical attribution** is a truthful, past-tense statement of what happened, such as "Made with Plystra from 2027 to 2028" or "Versions 1.0 to 1.4 were made with Plystra". It names no Plystra mark beyond the plain name, and it must not suggest that Plystra participates now or endorses the product.
 
@@ -255,7 +259,7 @@ Plystra does not collect or move money informally on anyone's behalf.
 The following must be settled with a lawyer and an accountant before the first agreement is signed:
 
 - the agreement for each form of partnership, and the amendment and notice used to change from one form to the other;
-- the trial agreement, covering the trial and the standard review, including the assignment of trial contributions, confidentiality, and deletion of source when no partnership follows;
+- the trial agreement, covering the trial and the Craft review, including the assignment of trial contributions, confidentiality, and deletion of source when no partnership follows;
 - the form of Plystra's written consent, and of the revocable right to state Plystra's participation;
 - the form of the partnership agreement, including the license to distribute and commercialize the product and the scope of its exclusivity, the assignment of Plystra's contributions, the perpetual license of Plystra's existing materials, the license to state Plystra's participation, confidentiality and its exception for independent development, termination, and the right of first negotiation;
 - the mutual indemnities, and how the author's responsibility for customers is made enforceable under each sales structure;
@@ -275,5 +279,5 @@ The following must be settled with a lawyer and an accountant before the first a
 
 - [Relationships](README.md): the three project relationships and their public wording.
 - [Membership](membership.md): how a partner author may become part of Plystra.
-- [Plystra Craft](https://github.com/plystra/craft): the standard partner products are reviewed against.
+- [Plystra Craft](https://github.com/plystra/craft): the standards from which a partnership agreement selects the Craft provisions a partner product must meet.
 - [Charter](../charter.md): why Plystra exists and what it aims to become.

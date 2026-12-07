@@ -18,7 +18,7 @@ Only the author of a partner product may become a member. Membership begins with
 
 A product creator who has proven themselves in a partnership may become a member when both they and Plystra want it. Membership is agreed between them; it is never automatic, and it is never a condition of a partnership or a reward promised to win one. Plystra's steward decides whether to offer membership and may decline without giving reasons.
 
-Plystra is a home for products, not for technical projects. Members are chosen for the strength of their products and their judgment: finding problems worth solving, forming independent views on experience, design, and business, and carrying an idea through to a complete and reliable product, whoever or whatever writes the code.
+Plystra partnerships and membership are for creators working with clear product intent. Libraries, CLIs, developer tools, infrastructure, and open-source software can all be products; neither commercialization nor having a graphical interface determines whether something is a product. Members are chosen for the strength of their products and their judgment: finding problems worth solving, forming independent views on experience, design, and stewardship, and carrying an idea through to a complete and reliable product, whoever or whatever writes the code. Meanwhile, Plystra itself remains open to a broader range of work, including technical projects, research, writing, and experiments; see [Charter](../charter.md).
 
 ## What membership is
 
@@ -53,7 +53,7 @@ Plystra does not share a partner author's confidential information, such as unre
 
 ## Speaking about membership
 
-A member may say that they are part of Plystra, for example:
+A member may make any truthful, non-misleading statement of their membership without being limited to a single fixed phrase, for example:
 
 > I'm part of Plystra.
 
@@ -61,7 +61,7 @@ A member may say that they are part of Plystra, for example:
 
 This is a current endorsement of the person, in the sense of [current endorsement and historical attribution](partnerships.md#current-endorsement-and-historical-attribution), and lasts only while the membership does. It must not suggest that the member is employed by Plystra LLC, acts for it, or speaks for it, unless a written authorization says so.
 
-Membership says nothing about a member's other products. A member's own product carries a statement of Plystra's participation only through a partnership, as described in [Plystra Partnerships](partnerships.md#stating-plystras-participation).
+Membership is personal and says nothing about a member's other products. It does not automatically make any of the member's own projects a Plystra project, a partner project, or a sponsored project; any project relationship requires its own formal basis under [Relationships](README.md).
 
 ## Ending membership
 
