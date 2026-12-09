@@ -4,7 +4,7 @@
 
 A Plystra project is a project owned and stewarded by Plystra LLC. Plystra is responsible for it in full.
 
-A Plystra project may be named after Plystra, such as "Plystra Auth", or carry a name of its own. A distinct name, domain, technical stack, business model, or maturity level does not change what the project is or what it owes. A project with a name of its own may establish a complete, independent brand identity—including its own name, logo, mark, and visual system—and may keep the Plystra name and wordmark off its own brand surfaces where its identity calls for it. Brand independence does not change ownership; its records and formal relationship statements still identify it as a Plystra project.
+A Plystra project may use the Plystra name or carry its own name, such as EvenRel. The same relationship and obligations apply across domains, technology stacks, business models, and maturity levels. A project with a name of its own may establish an independent identity, including its logo, mark, and visual system, and choose how to use the Plystra name and wordmark on its brand surfaces. Its records and formal relationship statements still identify it as a Plystra project.
 
 ## 2. Admission
 
